@@ -6,10 +6,6 @@
      F  = fakta antara    -> kesimpulan sebuah rule yang jadi premis rule lain
      D  = diagnosis akhir -> goal yang dibuktikan oleh mesin inferensi
 
-   Pola seperti contoh zookeeper:
-     premis G  = "has hair", "eats meat"
-     premis F  = "mammal", "carnivore"   (kesimpulan rule lain, dibuktikan rekursif)
-     goal D    = "cheetah", "tiger"
    ===================================================================== */
 
 /* ---------- Skala jawaban tingkat gejala ----------

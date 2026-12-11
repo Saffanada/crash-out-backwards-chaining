@@ -60,11 +60,11 @@ const stats = [
 ];
 
 const reviews = [
-  { user: "User 1", avatar: img.pp1, diagnose: "Overheating", stars: 5, text: "Suara kipas akhirnya hilang setelah ikuti langkahnya!" },
-  { user: "User 2", avatar: img.pp2, diagnose: "Blue Screen", stars: 4, text: "Pertanyaannya gampang, dan hasilnya sesuai masalahku." },
-  { user: "User 3", avatar: img.pp3, diagnose: "Graphic Glitch", stars: 5, text: "Tadinya bingung mulai dari mana, sekarang jadi tahu." },
-  { user: "User 4", avatar: img.pp4, diagnose: "Corrupted Install", stars: 4, text: "Simpel dan cepat, tanpa istilah teknis yang ribet." },
-  { user: "User 5", avatar: img.pp5, diagnose: "Overheating", stars: 5, text: "Persentase keyakinannya bikin hasilnya gampang dipercaya." },
+  { user: "Adinda", avatar: img.pp1, diagnose: "Overheating", stars: 5, text: "Suara kipas akhirnya hilang setelah ikuti langkahnya!" },
+  { user: "Saffana", avatar: img.pp2, diagnose: "Blue Screen", stars: 4, text: "Pertanyaannya gampang, dan hasilnya sesuai masalahku." },
+  { user: "Betari", avatar: img.pp3, diagnose: "Graphic Glitch", stars: 5, text: "Tadinya bingung mulai dari mana, sekarang jadi tahu." },
+  { user: "Agatha", avatar: img.pp4, diagnose: "Corrupted Install", stars: 4, text: "Simpel dan cepat, tanpa istilah teknis yang ribet." },
+  { user: "Mayzawa", avatar: img.pp5, diagnose: "Overheating", stars: 5, text: "Persentase keyakinannya bikin hasilnya gampang dipercaya." },
 ];
 
 /* Elemen meluncur masuk saat muncul di layar.
